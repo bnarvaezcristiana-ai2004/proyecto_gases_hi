@@ -1,0 +1,37 @@
+[package]
+name = "proyecto_gases_hi_rust"
+version = "0.1.0"
+edition = "2021"
+authors = ["Cristian Bravo"]
+description = "Procesamiento y análisis temporal de gases en Hermetia illucens"
+
+[dependencies]
+# Procesamiento de datos
+polars = "0.38"
+chrono = { version = "0.4", features = ["serde"] }
+
+# Visualización
+plotters = "0.3"
+plotters-bitmap = "0.3"
+
+# CSV
+csv = "1.3"
+
+# Serialización
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Logging
+log = "0.4"
+env_logger = "0.11"
+
+# Cálculo numérico
+ndarray = "0.15"
+
+# Manejo de errores
+anyhow = "1.0"
+thiserror = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = true

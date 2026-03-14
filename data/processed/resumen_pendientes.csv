@@ -1,0 +1,11 @@
+fecha,pendiente_co2,pendiente_ch4,r2_co2,r2_ch4,interpretacion
+2025-08-10,2.615193,2.900171,0.0145,0.0168,emision_creciente_ambos
+2025-08-18,28.167485,28.100602,0.1472,0.1466,emision_creciente_ambos
+2025-08-19,-5.441064,-5.441478,0.4712,0.4708,emision_decreciente_ambos
+2025-08-20,-0.457024,-0.479651,0.0039,0.0041,emision_decreciente_ambos
+2025-08-22,2.495619,2.685419,0.1081,0.1179,emision_creciente_ambos
+2025-08-25,-41.750271,-41.762790,0.6911,0.6911,emision_decreciente_ambos
+2025-09-09,-24.483740,-24.723191,0.1484,0.1535,emision_decreciente_ambos
+2025-09-11,-13.581248,-13.835721,0.0303,0.0327,emision_decreciente_ambos
+2025-09-13,-9.400534,-9.472707,0.0461,0.0466,emision_decreciente_ambos
+2025-09-17,-3.525986,-3.578092,0.0134,0.0138,emision_decreciente_ambos
